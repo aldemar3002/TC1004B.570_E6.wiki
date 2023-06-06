@@ -1,6 +1,6 @@
 Welcome to the TC1004B.570_E6 wiki!
 
-Antes de acceder a las demás páginas es muy importante leer esta información, para la resolución del reto se utilizaron 4 sensores los cuales nos leen diferentes variables físicas estos sensores y las variables que leen son:
+La siguiente información forma parte crucial del desarrollo de la solución, por lo que es importante revisarla antes de acceder a las demás páginas. Se han implementado 4 sensores que reciben señales físicas y las interpretan de tal forma que podamos trabajar con ellas digitalmente:
 
 DHT11: Sensor de temperatura y humedad.
 
