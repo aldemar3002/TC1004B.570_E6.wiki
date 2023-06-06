@@ -2,8 +2,11 @@ Welcome to the TC1004B.570_E6 wiki!
 Antes de acceder a las demás páginas es muy importante leer esta información, para la resolución del reto se utilizaron 4 sensores los cuales nos leen diferentes variables físicas estos sensores y las variables que leen son:
 
 DHT11: Sensor de temperatura y humedad.
+
 MQ-2 (FC-22): Sensor de humo y gas.
+
 HC-SR04: Sensor de Distancia Ultrasónico - lee la distancia entre el sensor y un objeto que tenga enfrente.
+
 KY-026: Sensor de flama.
 
 Antes de acceder a las demás paginas es importante leer los contenidos de las [Configuraciones](https://github.com/EFlamenco/TC1004B_IoT_ESP32/wiki/Configuraciones), así como también crear una base de datos en Firebase, la cual puedas crear en [Crear una base de datos de FireBase](https://github.com/EFlamenco/TC1004B_IoT_ESP32/wiki/Crear-una-base-de-datos-de-FireBase), ya que sin estas la solución no esta completa.
