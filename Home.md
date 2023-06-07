@@ -10,6 +10,7 @@ HC-SR04: Sensor de Distancia Ultrasónico - lee la distancia entre el sensor y u
 
 KY-026: Sensor de flama.
 
+Antes de empezar a trabajar con los sensores seleccionados, es necesario configurar algunas especificaciones necesarias del hardware para que este se desempeñe de la manera esperada, vamos a comenzar por la Configuración del SP32 en Arduino
 Antes de acceder a las demás paginas es importante leer los contenidos de las [Configuraciones](https://github.com/EFlamenco/TC1004B_IoT_ESP32/wiki/Configuraciones), así como también crear una base de datos en Firebase, la cual puedas crear en [Crear una base de datos de FireBase](https://github.com/EFlamenco/TC1004B_IoT_ESP32/wiki/Crear-una-base-de-datos-de-FireBase), ya que sin estas la solución no esta completa.
 
 Después de saber que sensor lee cada variable es importante acceder a la pagina [Conexiones](https://github.com/EFlamenco/TC1004B_IoT_ESP32/wiki/Conexiones) para conocer más al respecto de estos sensores.
