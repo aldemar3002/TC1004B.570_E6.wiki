@@ -12,4 +12,6 @@ Una vez descargadas las paqueterías y addons correspondientes se deberá elegir
 
 ![image](https://github.com/aldemar3002/TC1004B.570_E6/assets/77545156/40319232-c439-4c2c-bbd1-20de616650b3)
 
-Para empezar a desarrollar proyectos implementando los sensores habrá que incluir las librerías necesarias (Programa>Incluir Librería), en caso de requerirlo, y definir la modalidad de los pines utilizados.
+Para empezar a desarrollar proyectos implementando los sensores habrá que incluir las librerías necesarias (Programa>Incluir Librería), en caso de requerirlo, y definir la modalidad de los pines utilizados, en este caso después de seleccionar nuestra placa de desarrollo a usar, también definimos el puerto por el que se comunicará la computadora con nuestra placa de desarrollo.
+
+![image](https://github.com/aldemar3002/TC1004B.570_E6/assets/77545156/a030fada-781c-40e6-a342-60fe050d14ad)
