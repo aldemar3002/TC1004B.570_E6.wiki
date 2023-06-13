@@ -8,7 +8,7 @@ Estas URLs posibilitan la descarga de la paquetería para el manejo de la placa,
 
 ![image](https://github.com/aldemar3002/TC1004B.570_E6/assets/77545156/c480ea9b-e624-42ed-ad77-583096cb175a)
 
-Una vez descargadas las paqueterías y addons correspondientes se deberá elegir la placa de desarrollo a utilizar desde la pestaña Herramientas>Placa>ESP32 Arduino. Para nuestro caso, la placa que estaremos utilizando será aquella etiquetada como "FireBeetle-ESP32".
+Una vez descargadas las paqueterías y addons correspondientes se deberá elegir la placa de desarrollo a utilizar desde la pestaña Herramientas>Placa>ESP32 Arduino. Para nuestro caso, la placa que estaremos utilizando será aquella etiquetada como "ESP32 Dev module".
 
 ![image](https://github.com/aldemar3002/TC1004B.570_E6/assets/77545156/40319232-c439-4c2c-bbd1-20de616650b3)
 
