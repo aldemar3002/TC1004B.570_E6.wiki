@@ -1,6 +1,6 @@
 Welcome to the TC1004B.570_E6 wiki!
 
-La siguiente información forma parte crucial del desarrollo de la solución, por lo que es importante revisarla antes de acceder a las demás páginas. Se han implementado 4 sensores que reciben señales físicas y las interpretan de tal forma que podamos trabajar con ellas digitalmente:
+La siguiente información forma parte crucial del desarrollo de la solución, por lo que es importante una previa revisión de los contenidos antes de continuar. Se han implementado 4 sensores que reciben señales físicas y las interpretan de tal forma que podamos trabajar con ellas digitalmente:
 
 DHT11: Sensor de temperatura y humedad.
 
@@ -11,19 +11,12 @@ HC-SR04: Sensor de Distancia Ultrasónico - lee la distancia entre el sensor y u
 KY-026: Sensor de flama.
 
 Antes de empezar a trabajar con los sensores seleccionados, es necesario configurar algunas especificaciones necesarias del hardware para que este se desempeñe de la manera esperada, vamos a comenzar por la [Configuración del SP32 en Arduino](https://github.com/aldemar3002/TC1004B.570_E6/wiki/Configuraci%C3%B3n-del-ESP32-con-el-IDE-Arduino)
-Antes de acceder a las demás paginas es importante leer los contenidos de las [Configuraciones](https://github.com/EFlamenco/TC1004B_IoT_ESP32/wiki/Configuraciones), así como también crear una base de datos en Firebase, la cual puedas crear en [Crear una base de datos de FireBase](https://github.com/EFlamenco/TC1004B_IoT_ESP32/wiki/Crear-una-base-de-datos-de-FireBase), ya que sin estas la solución no esta completa.
+Para el correcto entendimiento de lo que se está haciendo en este proyecto, es relevante que se visiten los contenidos de las [Configuraciones y Requerimientos](https://github.com/EFlamenco/TC1004B_IoT_ESP32/wiki/Configuraciones). De este modo, ocupamos crear una base de datos en Firebase, para lo cual tenemos de apoyo [Creación y configuración de una base de datos de FireBase](https://github.com/EFlamenco/TC1004B_IoT_ESP32/wiki/Crear-una-base-de-datos-de-FireBase), puesto que son requisitos para que nuestra solución funcione como debe.
 
-Después de saber que sensor lee cada variable es importante acceder a la pagina [Conexiones](https://github.com/EFlamenco/TC1004B_IoT_ESP32/wiki/Conexiones) para conocer más al respecto de estos sensores.
+Con el fin de saber exactamente qué sensor recibe a nuestras distintas variables podemos checar las [Conexiones del Hardware](https://github.com/EFlamenco/TC1004B_IoT_ESP32/wiki/Conexiones) para ver a detalle las especificaciones de cada sensor.
 
-Después de revisar la página de conexiones pasar a [Solución ArduinoIDE-FireBase](https://github.com/EFlamenco/TC1004B_IoT_ESP32/wiki/Soluci%C3%B3n-ArduinoIDE-FireBase) para conocer cómo a través del microcontrolador ESP-32 logramos leer las variables de los sensores y escribirlas en la base de datos de FireBase.
+A través del microcontrolador ESP-32 interconectamos nuestros sensores y recibimos las variables de estos, para posteriormente proyectarlas en la base de datos de FireBase, si quieres saber cómo revisa la [Solución ArduinoIDE-FireBase](https://github.com/EFlamenco/TC1004B_IoT_ESP32/wiki/Soluci%C3%B3n-ArduinoIDE-FireBase)
 
+También hemos accedido a la base de datos, leído información y realizado modificaciones todo esto usando Python, el detalle de este procedimiento lo encontramos en la [Conexión Python-FireBase](https://github.com/EFlamenco/TC1004B_IoT_ESP32/wiki/Soluci%C3%B3n-Python-FireBase)
 
-Antes de acceder a las demás páginas, es crucial que leas los contenidos de las [Configuraciones](https://github.com/EFlamenco/TC1004B_IoT_ESP32/wiki/Configuraciones). Asimismo, debes crear una base de datos en Firebase, lo cual puedes hacer en [Crear una base de datos de FireBase](https://github.com/EFlamenco/TC1004B_IoT_ESP32/wiki/Crear-una-base-de-datos-de-FireBase), ya que sin estas acciones, la solución estará incompleta.
-
-Después de conocer qué sensor lee cada variable, es importante acceder a la página [Conexiones](https://github.com/EFlamenco/TC1004B_IoT_ESP32/wiki/Conexiones) para obtener más información al respecto de estos sensores.
-
-Una vez revisada la página de conexiones, procede a consultar [Solución ArduinoIDE-FireBase](https://github.com/EFlamenco/TC1004B_IoT_ESP32/wiki/Soluci%C3%B3n-ArduinoIDE-FireBase), donde se explica cómo, a través del microcontrolador ESP-32, logramos leer las variables de los sensores y escribirlas en la base de datos de Firebase.
-
-En la [Solución Python-FireBase](https://github.com/EFlamenco/TC1004B_IoT_ESP32/wiki/Soluci%C3%B3n-Python-FireBase), se detalla el proceso que seguimos para acceder a la base de datos mediante Python, leer información y realizar modificaciones, dependiendo de una condición.
-
-Para una experiencia más práctica de la solución, revisa [Solución AppInventor](https://github.com/EFlamenco/TC1004B_IoT_ESP32/wiki/Soluci%C3%B3n-AppInventor), donde se explica el desarrollo de una pequeña aplicación móvil y su aplicación en la solución del reto.
+Por último, hemos desarrollado con la ayuda de [App Inventor](https://appinventor.mit.edu/) una aplicación móvil que nos permitirá visualizar y realizar pequeñas interacciones con la información que recibimos de nuestros sensores, el procedimiento de la construcción de esta app se encuentra a detalle en la [Implementación con AppInventor](https://github.com/EFlamenco/TC1004B_IoT_ESP32/wiki/Soluci%C3%B3n-AppInventor).
