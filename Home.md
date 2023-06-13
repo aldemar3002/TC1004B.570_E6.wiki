@@ -4,9 +4,9 @@ La siguiente información forma parte crucial del desarrollo de la solución, po
 
 DHT11: Sensor de temperatura y humedad.
 
-MQ-2 (FC-22): Sensor de humo y gas.
+GY-521 ITG/MPU6050: Sensor Acelerómetro y Giroscopio. 
 
-HC-SR04: Sensor de Distancia Ultrasónico - lee la distancia entre el sensor y un objeto que tenga enfrente.
+KY-038: Sensor de Audio y Sonido.
 
 KY-026: Sensor de flama.
 
