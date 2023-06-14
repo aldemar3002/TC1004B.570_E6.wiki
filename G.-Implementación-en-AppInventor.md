@@ -20,7 +20,7 @@ Una vez que estamos dentro, vemos que nos son requeridas la API-KEY (FireBase To
 
 En esta demostración el tópico se llama "App_Inventor"
 
-![image](https://github.com/aldemar3002/TC1004B.570_E6/assets/77545156/90b22890-f6bf-4a46-8c08-07f3148752a0)
+![image](https://github.com/aldemar3002/TC1004B.570_E6/assets/77545156/08a06808-5b72-49f9-b491-7779c8cacd49)
 
 ### Programación por bloques
 
