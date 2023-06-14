@@ -9,6 +9,8 @@ El ESP-32 necesita conectarse a una red WiFi para actualizar las variables físi
 #include "Arduino.h"
 #include "addons/RTDBHelper.h"
 #include "DHT.h"
+#include <Wire.h>
+#include <MPU6050.h>
 ````
 
 Conexiones establecidas entre los sensores y la placa de desarrollo:
@@ -17,6 +19,9 @@ Conexiones establecidas entre los sensores y la placa de desarrollo:
 #define FLAMA_PIN 17   // Pin input para el puerto DO . Sensor flama
 #define KY-038_PIN 34  // Pin input sensor sonido 
 #define DHT_PIN 15     // Pin input para dht11
+// Pin input para el acelerometro
+Wire.begin(21, 22); // Inicializar la comunicación I2C en los pines 21 (SDA) y 22 (SCL) del ESP32
+mpu.initialize();
 
 ````
 
@@ -34,6 +39,12 @@ float t;                         // Sensor DHT
 float f;                         // Sensor DHT
 String numero;                   // String de Firebase /readings/numero
 int num;                         // valor de numero.toInt()
+MPU6050 mpu;
+int16_t accX, accY, accZ;
+  
+  // Configurar el acelerómetro con los parámetros deseados
+mpu.setAccelerometerRange(MPU6050_ACCEL_FS_2);
+
 ````
 Credenciales para conectarse a la red bajo protocolo WPA2-Personal:
 
@@ -157,8 +168,25 @@ void sensorSonido(){
     sonido = analogRead(MIC);
   }
 }
+
 void sensorMovimiento(){
-  movimiento=false;
+    // Leer los valores de aceleración en los ejes X, Y y Z
+  mpu.getAcceleration(&accX, &accY, &accZ);
+  
+  // Calcular la magnitud de la aceleración
+  float magnitud = sqrt(pow(accX, 2) + pow(accY, 2) + pow(accZ, 2));
+  
+  // Definir un umbral de movimiento para detectar el movimiento
+  float umbralMovimiento = 1000.0; // Ajusta este valor según tus necesidades
+  
+    // Verificar si se ha superado el umbral de movimiento
+  if (magnitud > umbralMovimiento) {
+    // Se ha detectado movimiento
+    movimiento=true;
+  }
+  else{
+    movimiento=false;
+  }
 }
 ``````
 
@@ -199,7 +227,7 @@ Se validan la escritura de las mediciones en la base de datos. Para capturar la 
       Serial.println("REASON: " + fbdo.errorReason());
     }
   ````
-Se valida la captura de la variable flama a la database en path readings/isFlame:
+Se valida la captura de la variable flama a la database en path App_Inventor/isFlame:
 
 
 ````
@@ -213,7 +241,7 @@ Se valida la captura de la variable flama a la database en path readings/isFlame
     }
 ````
 
-Se valida la captura de la variable h a la database en path readings/humedad:
+Se valida la captura de la variable h a la database en path App_Inventor/humedad:
 
 ````
     
