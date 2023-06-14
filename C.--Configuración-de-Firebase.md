@@ -15,8 +15,8 @@ Igual que el paso anterior, para crear un enlace correcto de nuestra FireBase co
 
 Para acceder a la información de la base de datos es necesario colocar el tópico donde se ubican los datos. En esta demostración el tópico se llama "App_Inventor", el recuadro a rellenar es el de "ProjectBucket" en dado caso que no se tenga este valor, el recuadro se deja vacío.
 
-![image](https://github.com/aldemar3002/TC1004B.570_E6/assets/77545156/5735583f-1d80-4d6a-b07f-0646f80d1f82)
+![image](https://github.com/aldemar3002/TC1004B.570_E6/assets/77545156/6c5864ac-9636-4f8a-b54d-398df06a813b)
 
 El "FireBase Token" es la API_KEY.
 
-![image](https://github.com/aldemar3002/TC1004B.570_E6/assets/77545156/94c6b343-6a89-4fe2-821a-1670bf7530a7)
+![image](https://github.com/aldemar3002/TC1004B.570_E6/assets/77545156/ac271f22-3891-47a3-9e05-d58dfdd5ed24)
