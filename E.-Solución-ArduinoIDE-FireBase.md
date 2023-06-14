@@ -161,8 +161,6 @@ void sensorMovimiento(){
 }
 ``````
 
-Función para validar la existencia de objetos en movimiento en cercanía del sensor dedicado:
-
 
 
 ````
@@ -198,10 +196,11 @@ Se validan la escritura de las mediciones en la base de datos. Para capturar la 
       Serial.println("REASON: " + fbdo.errorReason());
     }
   ````
+Se valida la captura de la variable flama a la database en path readings/isFlame:
 
-  Se manda la variable f a la database en path App_Inventor/temperaturaF
 
-
+````
+ // Se manda la variable f a la database en path App_Inventor/temperaturaF
     if (Firebase.RTDB.setFloat(&fbdo, "App_Inventor/temperaturaF", f)){
       Serial.println("PASSED");
     }
@@ -209,6 +208,11 @@ Se validan la escritura de las mediciones en la base de datos. Para capturar la 
       Serial.println("FAILED");
       Serial.println("REASON: " + fbdo.errorReason());
     }
+````
+
+Se valida la captura de la variable h a la database en path readings/humedad:
+
+````
     
     // Se manda la variable f a la database en path App_Inventor/humedad
     if (Firebase.RTDB.setFloat(&fbdo, "App_Inventor/humedad", h)){
@@ -227,6 +231,7 @@ Se validan la escritura de las mediciones en la base de datos. Para capturar la 
       Serial.println("FAILED");
       Serial.println("REASON: " + fbdo.errorReason());
     }
+````
 
     //Se manda la variable movimiento a la database en path App_Inventor/movement
     if (Firebase.RTDB.setBool(&fbdo, "App_Inventor/movimiento", movimiento)){
