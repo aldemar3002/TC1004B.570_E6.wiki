@@ -26,7 +26,7 @@ En esta demostración el tópico se llama "App_Inventor"
 
 Se han implementado 2 conjuntos de bloques. Para el que aparece a continuación, tenemos la funcionalidad de activación antes una actualización en la base de datos, el cual a través del nombre de identificación de la variable, la aplicación despliega las magnitudes que recibe la base de datos y actualiza la vista en la aplicación. Para esto vinculamos elementos de tipo Etiqueta con las variables almacenadas en la base de datos. Los bloques necesarios para dicha función son los siguientes.
 
-![image](https://github.com/aldemar3002/TC1004B.570_E6/assets/77545156/0d2a4f84-9d81-4d61-b80d-a73c52591cbd)
+![image](https://github.com/aldemar3002/TC1004B.570_E6/assets/77545156/35edcaa6-33b1-438d-b035-16402b00763f)
 
 Para el otro conjunto de bloques. Este cuenta con dos campos: Caracteres y Número, en los que el usuario ingresará datos de tipo String e Int, respectivamente. Al hacer click en el botón Enviar, la app actualizará estas entradas en la base de datos. La programación necesaria para esta función vincula los elementos propios de la aplicación y las variables en la base de datos.
 
