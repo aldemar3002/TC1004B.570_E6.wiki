@@ -227,7 +227,7 @@ Se validan la escritura de las mediciones en la base de datos. Para capturar la 
       Serial.println("REASON: " + fbdo.errorReason());
     }
   ````
-Se valida la captura de la variable flama a la database en path App_Inventor/isFlame:
+Se valida la captura de la variable flama a la database en path App_Inventor/flama:
 
 
 ````
