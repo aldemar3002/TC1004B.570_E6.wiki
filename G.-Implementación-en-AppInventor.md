@@ -30,6 +30,6 @@ Se han implementado 2 conjuntos de bloques. Para el que aparece a continuación,
 
 Para el otro conjunto de bloques. Este cuenta con dos campos: Caracteres y Número, en los que el usuario ingresará datos de tipo String e Int, respectivamente. Al hacer click en el botón Enviar, la app actualizará estas entradas en la base de datos. La programación necesaria para esta función vincula los elementos propios de la aplicación y las variables en la base de datos.
 
-![image](https://github.com/aldemar3002/TC1004B.570_E6/assets/77545156/3d3334ed-2472-449a-991b-1af594ff5ac3)
+![image](https://github.com/aldemar3002/TC1004B.570_E6/assets/77545156/4a54b55b-eb5c-4d1e-897e-ad5d4da4a72b)
 
 Para probar la app descarga este [Archivo](https://github.com/aldemar3002/TC1004B.570_E6/blob/main/demo_firebase.aia) e impórtalo a AppInventor.
