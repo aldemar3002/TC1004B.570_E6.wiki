@@ -14,7 +14,7 @@ Nos encontramos con un botón en la parte inferior de donde diseñamos, este bot
 
 ![image](https://github.com/aldemar3002/TC1004B.570_E6/assets/77545156/097f4111-8014-4fc8-9083-65a0799ff13a)
 
-Una vez que estamos dentro, vemos que nos son requeridas la API-KEY (FireBase Token)y la URL de la base de datos, además de que hay un campo llamado "Project Bucket", es aquí 
+Una vez que estamos dentro, vemos que nos son requeridas la API-KEY (FireBase Token)y la URL de la base de datos, además de que hay un campo llamado "Project Bucket", Para acceder a la información de la base de datos es necesario colocar el tópico donde se ubican los datos. En esta demostración el tópico se llama "App_Inventor", el recuadro a rellenar es el de "ProjectBucket" en dado caso que no se tenga este valor, el recuadro se deja vacío.
 
 ![image](https://github.com/aldemar3002/TC1004B.570_E6/assets/77545156/bba4e2b9-7a09-4b66-bc13-893b4310966f)
 
