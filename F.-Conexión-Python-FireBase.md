@@ -30,49 +30,53 @@ Las líneas siguientes utilizan la API de Firebase para crear una copia local de
 Utilizando un estatuto de repetición podemos iterar a través de todos los elementos guardados en la base de datos:
 
     for item in info.each():
-donde item cambiará en cada iteración, representando cada uno de los elementos disponibles, de ahí el método each(), que los enlista todos.
 
-En el código se incluyen varios estatutos de decisión if para determinar qué variable física se está accesando e imprimir las unidades adecuadas para la misma; todas siguen el mismo algoritmo general:
+donde `item` cambiará en cada iteración, representando cada uno de los elementos disponibles, de ahí el método `each()`, que los enlista todos.
 
-Detectar magnitud física
-Imprimir plantilla: "Elemento nombre = valor unidad
-Para esto se utilizan los métodos ´key()´, que devuelve el nombre de la etiqueta del elemento actual en la iteración, y ´val()´, que da su valor.
+Usamos condicionales `if` para determinar qué variable física se usa e imprimir lo correspondiente; todas siguen el mismo algoritmo general:
 
-Las únicas excepciones a este algoritmo suceden cuando:
+1. Detectar magnitud
+2. Imprimir: nombre = valor en unidad
+
+Para esto se utilizan los métodos `key()`, que devuelve el nombre de la etiqueta del elemento actual en la iteración, y `val()`, que da su valor.
+
+Las excepciones son:
 
 Se detecta un acceso al campo usuario, en cuyo caso la impresión varía ligeramente en el sentido de que no necesita unidades:
 
         if(item.key()=="usuario"):
-                print(f' Elemento {item.key()} = {item.val()}')
+                print(f' {item.key()} = {item.val()}')
 
-El campo numero, que debe de validar que el campo no contenga un valor mayor a 9, si esto sucede, entonces reemplaza el valor del campo usuario por la cadena "elemento mayor a 9". Esto se hace mediante el método update() como sigue:
-
-       elif(item.key()=="numero"): #caso especifico para el dato _numero_
+El campo numero, que debe de validar que el campo no contenga un valor mayor a 9, si esto sucede, entonces reemplaza el valor del campo usuario por la cadena "elemento mayor a 9". Esto se hace mediante el método `update()`:
+  
+        elif(item.key()=="numero"): #lectura de numero
             if(int(item.val())>9):
-                db.child("readings").update({"usuario":"elemento mayor a 9"}) #hace el cambio en campo usuario
+                db.child("App_Inventor").update({"usuario":"el numero es mayor a 9"}) #cambio en campo usuario
                 flag=True;
-                print(" Numero mayor que 9... ")
+                print(" El numero es mayor que 9... ")
             else:
-                print(f' Numero = {item.val()}')   
+                print(f' numero = {item.val()}')    
 
-Los campos isFlame y movement que no tienen un valor análogo y cuyo estado booleano es interpretado por el programa para desplegar una impresión más amigable;
+Los campos **flama** y **movimiento** cuyo estado booleano no permite que se siga la norma;
 
-         elif("isFlame" == item.key()): #caso para el booleano que indica si hay flama
+        elif("flama" == item.key()): #booleano de presencia de flama
             if(item.val()==False):
                 print(" No hay presencia de flama")
             else:
                 print(" Hay presencia de flama")
-        elif("movement"==item.key()): #caso para booleano de movimiento
+        elif("movimiento"==item.key()): #booleano de movimiento
             if(item.val()==False):
-                print(" No hay presencia de movimiento")
+                print(" No hay movimiento")
             else:
-                print(" Hay presencia de movimiento")
+                print(" Hay movimiento")
 
-Dentro del programa se maneja una flag de valor binario que sólo se activa si se entra al if que monitorea el valor del campo numero, lo cual quiere decir que se actualizará el valor del campo usuario. El valor de la flag, si está se levantó, se revisa al final del programa para advertir que habrá un cambio sobre el valor del campo mencionado:
+        
 
-        if(flag==True):
-            print("Campo de usuario se actualizará a 'elemento mayor a 9'") #en proxima impresión el cambio se reflejará, en esta no porque toda la 
-    información se descargó antes de la modificación
+Existe una flag de valor binario que sólo se activa si se entra al `if` que monitorea el valor del campo numero, lo cual quiere decir que se actualizará el valor del campo usuario. El valor de la flag, si está se levantó, se revisa al final del programa para advertir que habrá un cambio sobre el valor del campo mencionado:
+
+            if(flag==True):
+        print("Campo de usuario se actualizará a 'elemento mayor a 9'") 
+         #el cambio se reflejará en el próximo ciclo, 
 
 
-[codigo](https://github.com/aldemar3002/TC1004B.570_E6/blob/main/read.py)
+El código descrito anteriormente puedes encontrarlo aquí, [codigo](https://github.com/aldemar3002/TC1004B.570_E6/blob/main/read.py).
