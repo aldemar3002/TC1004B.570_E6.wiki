@@ -32,4 +32,4 @@ Para el otro conjunto de bloques. Este cuenta con dos campos: Caracteres y Núme
 
 ![image](https://github.com/aldemar3002/TC1004B.570_E6/assets/77545156/3d3334ed-2472-449a-991b-1af594ff5ac3)
 
-Para probar la app descarga [Archivo](https://github.com/aldemar3002/TC1004B.570_E6/blob/main/demo_firebase.aia) e importarlo a AppInventor.
+Para probar la app descarga este [Archivo](https://github.com/aldemar3002/TC1004B.570_E6/blob/main/demo_firebase.aia) e impórtalo a AppInventor.
