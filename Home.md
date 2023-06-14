@@ -7,7 +7,8 @@ DHT11: Sensor de temperatura y humedad.
 KY-038: Sensor de Audio y Sonido.
 
 KY-026: Sensor de flama.
- Sensor de movimiento 
+
+GY-521 ITG/MPU 5060: Acelerómetro para detectar movimiento 
 
 Antes de empezar a trabajar con los sensores seleccionados, es necesario configurar algunas especificaciones necesarias del hardware para que este se desempeñe de la manera esperada, vamos a comenzar por la [Configuración del SP32 en Arduino](https://github.com/aldemar3002/TC1004B.570_E6/wiki/A.--Configuraci%C3%B3n-del-ESP32-con-el-IDE-Arduino). De este modo, ocupamos crear una base de datos en Firebase, para lo cual tenemos de apoyo [Creación de una base de datos (FireBase)](https://github.com/aldemar3002/TC1004B.570_E6/wiki/B.--Creaci%C3%B3n-de-una-Base-de-datos-(FireBase)) y [Configuración de una base de datos de FireBase](https://github.com/aldemar3002/TC1004B.570_E6/wiki/C.--Configuraci%C3%B3n-de-Firebase), puesto que son requisitos para que nuestra solución funcione como debe.
 
