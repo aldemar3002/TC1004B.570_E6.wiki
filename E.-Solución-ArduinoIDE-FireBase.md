@@ -35,6 +35,46 @@ float f;                         // Sensor DHT
 String numero;                   // String de Firebase /readings/numero
 int num;                         // valor de numero.toInt()
 ````
+Credenciales para conectarse a la red bajo protocolo WPA2-Personal:
+
+````
+const char* ssid = "HUAWEIY5p";
+const char* password = "12345678";
+````
+
+// Credenciales para el escritura de datos en Firebase
+
+````
+#define USER_EMAIL "a01733320@tec.mx"
+#define USER_PASSWORD "123456"
+````
+// API Key de la DB en Firebase
+
+````
+#define API_KEY "AIzaSyBs8i0oqsu-hM0ffjXYoAdmdu7zj3PxtIo"//AIzaSyAjjTHMIV0y394tayvijhU-aVVcKdkIZxU
+````
+
+// Definimos el URL de la base de datos
+
+````
+#define DATABASE_URL "https://prueba1-e14aa-default-rtdb.firebaseio.com"
+````
+
+//Define Firebase Data object
+
+````
+FirebaseData fbdo;
+
+FirebaseAuth auth;
+FirebaseConfig config;
+
+unsigned long sendDataPrevMillis = 0;
+int intValue;
+float floatValue;
+// Valor booleano para evaluar el inicio de sesion exitoso
+bool signupOK = false;
+````
+
 
 
 
