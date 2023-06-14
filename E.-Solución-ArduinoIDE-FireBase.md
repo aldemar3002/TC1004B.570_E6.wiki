@@ -15,9 +15,11 @@ Conexiones establecidas entre los sensores y la placa de desarrollo:
 
 ````
 #define FLAMA_PIN 17   // Pin input para el puerto DO . Sensor flama
-#define S_MOV_PIN 19   // Pin input para el acelerometro
+#define KY-038_PIN 34  // Pin input sensor sonido 
 #define DHT_PIN 15     // Pin input para dht11
+
 ````
+
 
 
 
