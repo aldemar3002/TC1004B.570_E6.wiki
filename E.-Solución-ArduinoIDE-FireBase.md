@@ -251,5 +251,7 @@ Se valida la captura de la variable h a la database en path readings/humedad:
       Serial.println("REASON: " + fbdo.errorReason());
     }
     
-  }
-}
+      }
+    }
+
+Si desea revisar a detalle el código haga click aquí
