@@ -254,4 +254,4 @@ Se valida la captura de la variable h a la database en path readings/humedad:
       }
     }
 
-Si desea revisar a detalle el código haga click aquí
+Si desea revisar a detalle el código haga click [aquí](https://github.com/aldemar3002/TC1004B.570_E6/blob/main/WPA2Personal_WiFi_upload1.ino)
