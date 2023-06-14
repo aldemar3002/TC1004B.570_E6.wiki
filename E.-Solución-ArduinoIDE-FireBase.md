@@ -82,3 +82,148 @@ void setup() {
   dht.begin();                // Se inicializa la lectura del sensor DHT11
   delay(10);                  // Delay
 ````
+Se desplegará información sobre la red WiFi a la que se conectará:
+
+````
+ Serial.println();
+  Serial.print("Connecting to ");
+  // Se imprime el ssid de la red declarada
+  Serial.println(ssid);
+  // Se inicializa la conexion a Internet con las credenciales declaradas
+  WiFi.begin(ssid, password);
+  
+  while (WiFi.status() != WL_CONNECTED) {
+      delay(500);
+      Serial.print(".");
+  }
+````
+Una vez se haya establecido conexión con la red se configura la conexión con la base de datos a partir de las credenciales declaradas en el código:
+````
+  Serial.println("");
+  Serial.println("WiFi connected");
+  Serial.println("IP address: ");
+  Serial.println(WiFi.localIP());
+  // Se asigna la variable API_KEY a config.api_key
+  config.api_key = API_KEY;
+  // Se asigna la variable DATABASE_URL a config.database_url
+  config.database_url = DATABASE_URL;
+  // Se verifica que el loggeo con la DB haya sido exitoso
+  if (Firebase.signUp(&config, &auth, "", "")){
+    Serial.println("ok");
+    signupOK = true;
+  }
+  else{
+    Serial.printf("%s\n", config.signer.signupError.message.c_str());
+  }
+  /* Assign the callback function for the long running token generation task */
+  config.token_status_callback = tokenStatusCallback; //see addons/TokenHelper.h
+  // Se inicializa Firebase con las credenciales declaradas anteriormente
+  Firebase.begin(&config, &auth);
+  Firebase.reconnectWiFi(true);
+}
+````
+
+int value = 0;
+
+
+void sensorTempHum(){
+  // Se lee humedad
+  h = dht.readHumidity();
+  // Se lee temperatura en grados Celsius, magnitud predeterminada
+  t = dht.readTemperature();
+  // Se lee temperatura en grados Fahrenheit, parametro true
+  f = dht.readTemperature(true);
+}
+
+void sensorFlama(){
+  isFlame = digitalRead(FLAMA_PIN);   // Se le asigna a isFlame el valor recibido por el sensor de flama
+  if(isFlame==HIGH){
+    flama=false;
+  }
+  else{
+    flama=true;
+  }
+}
+
+void sensorSonido(){
+    //Detecta el sonido más alto (nunca se usa delay)  KY-038
+  if (sonido < analogRead(MIC)){
+    sonido = analogRead(MIC);
+  }
+}
+
+
+
+void sensorMovimiento(){
+  movimiento=false;
+}
+
+void loop() {
+  delay(2000);
+  // Se llaman a la funciones dedicadas a las mediciones
+  sensorTempHum();
+  sensorFlama();
+  sensorSonido();
+  sensorMovimiento();
+
+  // Se validan diversas cuestiones para determinar que la conexion wifi y el logging in a la base de datos haya sido exitoso
+  if (Firebase.ready() && signupOK && (millis() - sendDataPrevMillis > 15000 || sendDataPrevMillis == 0)) {
+    sendDataPrevMillis = millis();
+    // Para todas las escrituras de variables, se valida que la escritura haya sido exitosa
+    // En caso de que no se pueda escribir la lectura, se imprime la razon del error
+    // Se manda la variable t a la database en path App_Inventor/temperaturaC
+    if (Firebase.RTDB.setFloat(&fbdo, "App_Inventor/temperaturaC", t)){
+      Serial.println("PASSED");
+    }
+    else {
+      Serial.println("FAILED");
+      Serial.println("REASON: " + fbdo.errorReason());
+    }
+    
+    // Se manda la variable f a la database en path App_Inventor/temperaturaF
+    if (Firebase.RTDB.setFloat(&fbdo, "App_Inventor/temperaturaF", f)){
+      Serial.println("PASSED");
+    }
+    else {
+      Serial.println("FAILED");
+      Serial.println("REASON: " + fbdo.errorReason());
+    }
+    
+    // Se manda la variable f a la database en path App_Inventor/humedad
+    if (Firebase.RTDB.setFloat(&fbdo, "App_Inventor/humedad", h)){
+      Serial.println("PASSED");
+    }
+    else {
+      Serial.println("FAILED");
+      Serial.println("REASON: " + fbdo.errorReason());
+    }
+
+    //Se manda la variable flama a la database en path App_Inventor/flama
+    if (Firebase.RTDB.setBool(&fbdo, "App_Inventor/flama", flama)){
+      Serial.println("PASSED");
+    }
+    else {
+      Serial.println("FAILED");
+      Serial.println("REASON: " + fbdo.errorReason());
+    }
+
+    //Se manda la variable movimiento a la database en path App_Inventor/movement
+    if (Firebase.RTDB.setBool(&fbdo, "App_Inventor/movimiento", movimiento)){
+      Serial.println("PASSED");
+    }
+    else {
+      Serial.println("FAILED");
+      Serial.println("REASON: " + fbdo.errorReason());
+    }
+
+    // Se manda la variable sonido a la database en App_Inventor/distance
+    if (Firebase.RTDB.setFloat(&fbdo, "App_Inventor/sonido", sonido)){
+      Serial.println("PASSED");
+    }
+    else {
+      Serial.println("FAILED");
+      Serial.println("REASON: " + fbdo.errorReason());
+    }
+    
+  }
+}
