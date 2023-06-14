@@ -13,4 +13,7 @@
 ## Pinout del Sensor Acelerómetro GY-521 ITG/MPU6050 
 ![image](https://github.com/aldemar3002/TC1004B.570_E6/assets/77545156/31622248-9431-44df-95c9-d6619b359fb3)
 
+![WhatsApp Image 2023-06-14 at 17 57 54](https://github.com/aldemar3002/TC1004B.570_E6/assets/77545156/815d05aa-3976-4cbd-81eb-5e05eeca29ab)
+
+![WhatsApp Image 2023-06-14 at 17 57 54](https://github.com/aldemar3002/TC1004B.570_E6/assets/77545156/c8aa5f3a-e95e-46a5-933f-7834dd0f488e)
 
