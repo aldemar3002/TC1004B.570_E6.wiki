@@ -20,8 +20,21 @@ Conexiones establecidas entre los sensores y la placa de desarrollo:
 
 ````
 
+Se declaran las variables designadas para almacenar la lectura de los sensores:
 
-
+````
+//Variables
+int isFlame = HIGH;              // Sensor flama. HIGH significa NO FLAME
+bool flama;                      // Variable booleana para validar la presencia de flama
+bool movimiento=false;           // Variable booleana para validar la presencia de movimiento
+bool sonido;                     //Sensor sonido
+float duration_us, distance_cm;  // Sensor distancia
+float h;                         // Sensor DHT
+float t;                         // Sensor DHT
+float f;                         // Sensor DHT
+String numero;                   // String de Firebase /readings/numero
+int num;                         // valor de numero.toInt()
+````
 
 
 
