@@ -8,6 +8,14 @@ Para conectarnos a la base de datos de FireBase e interactuar con ella es necesa
 
 ![image](https://github.com/aldemar3002/TC1004B.570_E6/assets/77545156/9e34f942-fe6a-45b4-93e5-8d0ca77f6fa3)
 
+## Enlace con AppInventor
+Igual que el paso anterior, para crear un enlace correcto de nuestra FireBase con AppInventor es necesario tener la API-KEY y la URL de nuestra base de datos.
+![image](https://github.com/aldemar3002/TC1004B.570_E6/assets/77545156/d70b37fc-66f3-4e92-86f9-eed281bcbbd2)
 
+Para acceder a la información de la base de datos es necesario colocar el tópico donde se ubican los datos. En esta demostración el tópico se llama "App_Inventor", en dado caso que no se tenga este valor, el recuadro se deja vacío.
 
+![image](https://github.com/aldemar3002/TC1004B.570_E6/assets/77545156/73d2eb93-5455-44cf-a58e-c93439299eca)
 
+El "FireBase Token" es la API_KEY.
+
+![image](https://github.com/aldemar3002/TC1004B.570_E6/assets/77545156/94c6b343-6a89-4fe2-821a-1670bf7530a7)
