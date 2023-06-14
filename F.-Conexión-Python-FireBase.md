@@ -1,4 +1,4 @@
-
+> khbb
 El código desarrollado en Python utiliza la biblioteca Pyrebase, que proporciona una interfaz sencilla para integrar las características de nuestro proyecto. Utilizamos el método "database()" para obtener la base de datos en tiempo real. Iteramos a través de los elementos utilizando los métodos "key()" y "val()" para obtener las etiquetas y los valores almacenados en la base de datos.
 
 Este programa no solicita ninguna entrada por parte del usuario. Sus salidas se presentan directamente en la pantalla junto con una línea opcional que informa al usuario cuando se realizó una modificación en la base de datos debido a la detección de un número mayor a nueve.
