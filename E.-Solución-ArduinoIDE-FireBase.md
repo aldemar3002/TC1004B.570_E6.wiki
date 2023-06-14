@@ -1,6 +1,6 @@
 Explicación paso a paso del código en el que a través del ESP32 y 4 sensores que leen variables físicas, escriben en la base de datos de Firebase los valores.
 Las librerías a utilizar se declaran en el header del documento .ino de la siguiente manera:
-
+El ESP-32 necesita conectarse a una red WiFi para actualizar las variables físicas en la base de datos estaremos empleando la librería WiFi.h y Firebase_ESP_Client.h . Así mismo, los addons TokenHelper.h y RTDBHelper.h se incluyen para facilitar el proceso de establecer conexión con la base de datos. Para hacer uso del sensor DHT11 debemos incluir la librería DHT.h.
 ````
 #include <esp_wpa2.h>
 #include <WiFi.h>
@@ -75,6 +75,7 @@ float floatValue;
 bool signupOK = false;
 ````
 inician variables: 
+Previo a la ejecución de la función loop(), la función setup() se encarga de inicializar las variables, establecer las modalidades de los pines y empezar a utilizar las librerías declaradas.
 
 ````
 void setup() {
@@ -124,7 +125,7 @@ Una vez se haya establecido conexión con la red se configura la conexión con l
 int value = 0;
 ````
 
-
+Para la obtención de mediciones definimos varias funciones a ser llamadas en la función loop() del archivo .ino . Primeramente, las mediciones referentes a la temperatura y humedad se llevan a cabo en la función sensorTempHum().
 ````
 void sensorTempHum(){
   // Se lee humedad
@@ -253,5 +254,6 @@ Se valida la captura de la variable h a la database en path readings/humedad:
     
       }
     }
+````
 
 Si desea revisar a detalle el código haga click [aquí](https://github.com/aldemar3002/TC1004B.570_E6/blob/main/WPA2Personal_WiFi_upload1.ino)
