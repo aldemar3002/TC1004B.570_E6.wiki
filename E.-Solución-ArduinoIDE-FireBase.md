@@ -162,7 +162,9 @@ void sensorMovimiento(){
 }
 ``````
 
+Por último, se presenta la funcion loop(). En esta función las primeras instrucciones son tomar las mediciones correspondientes y posterior a ello empieza a actualizarlas en la base de datos: Todo lo descrito a continuación pertenece a la función loop().
 
+Se llaman a la funciones dedicadas a las mediciones.
 
 ````
 void loop() {
