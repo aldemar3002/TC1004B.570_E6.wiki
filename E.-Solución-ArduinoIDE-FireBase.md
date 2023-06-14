@@ -156,14 +156,13 @@ void sensorSonido(){
     sonido = analogRead(MIC);
   }
 }
-``````
-
-Función para validar la existencia de objetos en movimiento en cercanía del sensor dedicado:
-````
 void sensorMovimiento(){
   movimiento=false;
 }
-````
+``````
+
+Función para validar la existencia de objetos en movimiento en cercanía del sensor dedicado:
+
 
 
 ````
