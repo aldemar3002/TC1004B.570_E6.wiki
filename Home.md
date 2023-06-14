@@ -4,8 +4,6 @@ La siguiente información forma parte crucial del desarrollo de la solución, po
 
 DHT11: Sensor de temperatura y humedad.
 
-GY-521 ITG/MPU6050: Sensor Acelerómetro y Giroscopio. 
-
 KY-038: Sensor de Audio y Sonido.
 
 KY-026: Sensor de flama.
