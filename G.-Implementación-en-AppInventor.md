@@ -4,7 +4,7 @@ Este apartado está dedicado a la explicación del desarrollo de una aplicación
 
 Para el diseño de nuestra solución, nos hemos ido por algo bastante sencillo pero funcional
 
-![image](https://github.com/aldemar3002/TC1004B.570_E6/assets/77545156/7412f357-e163-4a5c-b708-f26f20e2a854)
+![image](https://github.com/aldemar3002/TC1004B.570_E6/assets/77545156/6fbe74bc-3266-4ccc-b230-8ff72139219b)
 
 En los campos donde tenemos los "0" es en donde se actualizarán nuestros datos recibidos de los sensores. Podemos identificar también unos rectángulos que nos piden que ingresemos texto, aquí es donde el usuario puede ingresar el valor que desea escribir en la base de datos.
 
@@ -18,7 +18,7 @@ Una vez que estamos dentro, vemos que nos son requeridas la API-KEY (FireBase To
 
 ![image](https://github.com/aldemar3002/TC1004B.570_E6/assets/77545156/bba4e2b9-7a09-4b66-bc13-893b4310966f)
 
-n esta demostración el tópico se llama "App_Inventor"
+En esta demostración el tópico se llama "App_Inventor"
 
 ![image](https://github.com/aldemar3002/TC1004B.570_E6/assets/77545156/90b22890-f6bf-4a46-8c08-07f3148752a0)
 
