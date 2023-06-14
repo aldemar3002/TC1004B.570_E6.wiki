@@ -74,9 +74,11 @@ float floatValue;
 // Valor booleano para evaluar el inicio de sesion exitoso
 bool signupOK = false;
 ````
+inician variables: 
 
-
-
-
-
-
+````
+void setup() {
+  Serial.begin(115200);       // Se incializa el puerto serial con tasa de informacion en 115200 bits/segundos
+  dht.begin();                // Se inicializa la lectura del sensor DHT11
+  delay(10);                  // Delay
+````
