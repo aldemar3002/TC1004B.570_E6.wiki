@@ -52,4 +52,4 @@ La información sobre el acceso a la base de datos se encuentra en el apartado g
 
 ## Variables de la Base de Datos
 
-![image](https://github.com/aldemar3002/TC1004B.570_E6/assets/77545156/9ccf6ac6-381f-41b2-91c8-3c3429b5bb4c)
+![image](https://github.com/aldemar3002/TC1004B.570_E6/assets/77545156/aecc54e2-c81b-47a5-907b-36c6d53bdbde)
