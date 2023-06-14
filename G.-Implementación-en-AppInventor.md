@@ -10,10 +10,14 @@ En los campos donde tenemos los "0" es en donde se actualizarán nuestros datos 
 
 ### Definición de la conexión con FireBase
 
+Nos encontramos con un botón en la parte inferior de donde diseñamos, este botón no interactúa con la interfaz del usuario, pero es útil para nosotros ya que nos despliega las propiedades necesarias para el enlace con FireBase 
+
 ![image](https://github.com/aldemar3002/TC1004B.570_E6/assets/77545156/097f4111-8014-4fc8-9083-65a0799ff13a)
+
+Una vez que estamos dentro, vemos que nos son requeridas la API-KEY (FireBase Token)y la URL de la base de datos, además de que hay un campo llamado "Project Bucket", es aquí 
 
 ![image](https://github.com/aldemar3002/TC1004B.570_E6/assets/77545156/bba4e2b9-7a09-4b66-bc13-893b4310966f)
 
-![image](https://github.com/aldemar3002/TC1004B.570_E6/assets/77545156/655a3690-f75f-41d3-a272-a6eefe900be9)
+![image](https://github.com/aldemar3002/TC1004B.570_E6/assets/77545156/90b22890-f6bf-4a46-8c08-07f3148752a0)
 
 ### Programación por bloques
