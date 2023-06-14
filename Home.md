@@ -10,8 +10,7 @@ KY-038: Sensor de Audio y Sonido.
 
 KY-026: Sensor de flama.
 
-Antes de empezar a trabajar con los sensores seleccionados, es necesario configurar algunas especificaciones necesarias del hardware para que este se desempeñe de la manera esperada, vamos a comenzar por la [Configuración del SP32 en Arduino](https://github.com/aldemar3002/TC1004B.570_E6/wiki/A.--Configuraci%C3%B3n-del-ESP32-con-el-IDE-Arduino)
-Para el correcto entendimiento de lo que se está haciendo en este proyecto, es relevante que se visiten los contenidos de las [Configuraciones y Requerimientos](https://github.com/aldemar3002/TC1004B.570_E6/wiki/B.--Configuraciones-y-Requerimientos). De este modo, ocupamos crear una base de datos en Firebase, para lo cual tenemos de apoyo [Creación y configuración de una base de datos de FireBase](https://github.com/aldemar3002/TC1004B.570_E6/wiki/C.--Configuraci%C3%B3n-de-Firebase), puesto que son requisitos para que nuestra solución funcione como debe.
+Antes de empezar a trabajar con los sensores seleccionados, es necesario configurar algunas especificaciones necesarias del hardware para que este se desempeñe de la manera esperada, vamos a comenzar por la [Configuración del SP32 en Arduino](https://github.com/aldemar3002/TC1004B.570_E6/wiki/A.--Configuraci%C3%B3n-del-ESP32-con-el-IDE-Arduino). De este modo, ocupamos crear una base de datos en Firebase, para lo cual tenemos de apoyo [Creación y configuración de una base de datos de FireBase](https://github.com/aldemar3002/TC1004B.570_E6/wiki/C.--Configuraci%C3%B3n-de-Firebase), puesto que son requisitos para que nuestra solución funcione como debe.
 
 Con el fin de saber exactamente qué sensor recibe a nuestras distintas variables podemos checar las [Conexiones del Hardware](https://github.com/aldemar3002/TC1004B.570_E6/wiki/D.-Conexiones-del-Hardware) para ver a detalle las especificaciones de cada sensor.
 
