@@ -121,11 +121,11 @@ Una vez se haya establecido conexión con la red se configura la conexión con l
   Firebase.begin(&config, &auth);
   Firebase.reconnectWiFi(true);
 }
+int value = 0;
 ````
 
-int value = 0;
 
-
+````
 void sensorTempHum(){
   // Se lee humedad
   h = dht.readHumidity();
@@ -134,7 +134,10 @@ void sensorTempHum(){
   // Se lee temperatura en grados Fahrenheit, parametro true
   f = dht.readTemperature(true);
 }
+````
 
+Función para validar la presencia de llama en cercanía del sensor dedicado:
+````
 void sensorFlama(){
   isFlame = digitalRead(FLAMA_PIN);   // Se le asigna a isFlame el valor recibido por el sensor de flama
   if(isFlame==HIGH){
@@ -144,20 +147,26 @@ void sensorFlama(){
     flama=true;
   }
 }
+````
 
+````
 void sensorSonido(){
     //Detecta el sonido más alto (nunca se usa delay)  KY-038
   if (sonido < analogRead(MIC)){
     sonido = analogRead(MIC);
   }
 }
+``````
 
-
-
+Función para validar la existencia de objetos en movimiento en cercanía del sensor dedicado:
+````
 void sensorMovimiento(){
   movimiento=false;
 }
+````
 
+
+````
 void loop() {
   delay(2000);
   // Se llaman a la funciones dedicadas a las mediciones
@@ -165,13 +174,23 @@ void loop() {
   sensorFlama();
   sensorSonido();
   sensorMovimiento();
+````
 
   // Se validan diversas cuestiones para determinar que la conexion wifi y el logging in a la base de datos haya sido exitoso
+
+````
   if (Firebase.ready() && signupOK && (millis() - sendDataPrevMillis > 15000 || sendDataPrevMillis == 0)) {
     sendDataPrevMillis = millis();
     // Para todas las escrituras de variables, se valida que la escritura haya sido exitosa
     // En caso de que no se pueda escribir la lectura, se imprime la razon del error
     // Se manda la variable t a la database en path App_Inventor/temperaturaC
+````
+
+
+Se validan la escritura de las mediciones en la base de datos. Para capturar la temperatura en grados Celsius:
+
+
+````
     if (Firebase.RTDB.setFloat(&fbdo, "App_Inventor/temperaturaC", t)){
       Serial.println("PASSED");
     }
@@ -179,8 +198,11 @@ void loop() {
       Serial.println("FAILED");
       Serial.println("REASON: " + fbdo.errorReason());
     }
-    
-    // Se manda la variable f a la database en path App_Inventor/temperaturaF
+  ````
+
+  Se manda la variable f a la database en path App_Inventor/temperaturaF
+
+
     if (Firebase.RTDB.setFloat(&fbdo, "App_Inventor/temperaturaF", f)){
       Serial.println("PASSED");
     }
